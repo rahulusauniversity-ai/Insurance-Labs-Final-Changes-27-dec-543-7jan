@@ -108,8 +108,8 @@ export default function Footer() {
               <li className="flex items-start gap-3">
                 <MapPin className="text-secondary shrink-0 mt-1" size={18} />
                 <span data-testid="text-address-footer">
-                  Address: Office No. 112, Regus Business Centre, Honda Big
-                  Wing, Scheme No. 78, Indore, Madhya Pradesh
+                  Address: Office No 112 , Regus Business Centre Scheme No 78
+                  Near Sky Corporate Indore Madhya Pradesh , 452010
                 </span>
               </li>
               <li className="flex items-center gap-3">
@@ -119,7 +119,7 @@ export default function Footer() {
               <li className="flex items-center gap-3">
                 <Mail className="text-secondary shrink-0" size={18} />
                 <span data-testid="text-email-footer">
-                  insurancelabs2@gmail.com
+                  anshul.p@insurancelab.in
                 </span>
               </li>
             </ul>

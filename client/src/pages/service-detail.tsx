@@ -1063,7 +1063,7 @@ export default function ServiceDetail() {
             alt={service.title}
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/60 to-transparent"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-primary/50 via-primary/50 to-transparent"></div>
         </div>
 
         <div className="container mx-auto px-4 md:px-6 relative z-10 text-white pt-20">

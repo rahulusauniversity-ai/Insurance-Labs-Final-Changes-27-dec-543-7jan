@@ -40,7 +40,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 // Assets
-import heroBg from "@assets/generated_images/Insurancelab.png";
+import heroBg from "@assets/generated_images/insurancefinalhero.png";
 import aboutImg from "@assets/generated_images/insurancebaout.png";
 import whyUsImg from "@assets/generated_images/istockphoto-1298816514-612x612.jpg";
 import ctaBg from "@assets/generated_images/abstract_royal_blue_background.png";
@@ -49,7 +49,7 @@ import blog2 from "@assets/generated_images/business_growth_analysis.png";
 import blog3 from "@assets/generated_images/car_insurance_assistance.png";
 import serviceHome from "@assets/generated_images/home insurance.jpg";
 import serviceHealth from "@assets/generated_images/lifeinsurance.jpg";
-import serviceBusiness from "@assets/generated_images/businessinsuranceone.jpg";
+import serviceBusiness from "@assets/generated_images/businessinsurance final.png";
 import serviceCar from "@assets/generated_images/carinsurance.jpg";
 import personalinsurance from "@assets/generated_images/insurance_four.avif";
 import businessinsurance from "@assets/generated_images/businessinsurance.jpg";
@@ -148,9 +148,10 @@ export default function Home() {
               {JSON.stringify({
                 "@context": "https://schema.org",
                 "@type": "WebPage",
-                "name": "Insurance Lab - Best Insurance Service in Indore",
-                "description": "Leading insurance consultancy in Indore offering Health, Life, and Business insurance. IRDAI certified experts.",
-                "url": "https://insurancelab.in/"
+                name: "Insurance Lab - Best Insurance Service in Indore",
+                description:
+                  "Leading insurance consultancy in Indore offering Health, Life, and Business insurance. IRDAI certified experts.",
+                url: "https://insurancelab.in/",
               })}
             </script>
 
@@ -773,11 +774,11 @@ export default function Home() {
                   className="space-y-4"
                   onSubmit={(e) => {
                     e.preventDefault();
-                    
+
                     const form = e.currentTarget;
                     const nameInput = form.elements[0] as HTMLInputElement;
                     const emailInput = form.elements[1] as HTMLInputElement;
-                    
+
                     const name = nameInput.value;
                     const email = emailInput.value;
 
@@ -958,7 +959,7 @@ export default function Home() {
               <ChevronRight size={24} />
             </button>
           </div>
-          
+
           <div className="text-center mt-12">
             <Link href="/blog">
               <Button className="bg-transparent border-2 border-primary text-primary hover:bg-primary hover:text-white px-8 py-3 rounded-full font-bold transition-all">

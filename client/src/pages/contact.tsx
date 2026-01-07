@@ -183,7 +183,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="font-bold text-primary mb-1">Email</h4>
-                    <p className="text-slate-600">insurancelabs2@gmail.com</p>
+                    <p className="text-slate-600">anshul.p@insurancelab.in</p>
                   </div>
                 </div>
 
@@ -194,8 +194,8 @@ export default function Contact() {
                   <div>
                     <h4 className="font-bold text-primary mb-1">Address</h4>
                     <p className="text-slate-600">
-                      Address: Office No. 112, Regus Business Centre, Honda Big
-                      Wing, Scheme No. 78, Indore, Madhya Pradesh
+                      Address: Office No 112 , Regus Business Centre Scheme No
+                      78 Near Sky Corporate Indore Madhya Pradesh , 452010
                     </p>
                   </div>
                 </div>
@@ -273,11 +273,11 @@ export default function Contact() {
             {[
               {
                 title: "Personal Insurance",
-                desc: "Individual coverage for all life stages",
+                desc: "Cover for you and your family—health, motor, life, term, home, travel and more.",
               },
               {
                 title: "Business Insurance",
-                desc: "Enterprise-level protection and advisory",
+                desc: "Comprehensive cover for liability, property, engineering, marine and manpower—tailored for SMEs and enterprises.",
               },
               {
                 title: "Investments & Loans",
