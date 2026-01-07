@@ -48,25 +48,25 @@ export default function Header({ isTransparent = false }: HeaderProps) {
       >
         <div className="container mx-auto px-4 md:px-4 flex items-center justify-between">
           <Link href="/">
-            <a className="flex items-center gap-2 cursor-pointer">
+            <div className="flex items-center gap-2 cursor-pointer">
               <img src={logo} alt="Insurance Lab" className="h-10 w-auto" />
-            </a>
+            </div>
           </Link>
 
           {/* Desktop Nav */}
           <nav className="hidden xl:flex items-center gap-6">
             {navLinks.map((link) => (
               <Link key={link.href} href={link.href}>
-                <a
+                <div
                   className={cn(
-                    "text-sm font-semibold uppercase tracking-wide transition-colors",
+                    "text-sm font-semibold uppercase tracking-wide transition-colors cursor-pointer",
                     location === link.href
                       ? "text-secondary"
                       : "text-slate-700 hover:text-secondary",
                   )}
                 >
                   {link.label}
-                </a>
+                </div>
               </Link>
             ))}
           </nav>
@@ -111,9 +111,9 @@ export default function Header({ isTransparent = false }: HeaderProps) {
               <div className="flex flex-col p-4 gap-2">
                 {navLinks.map((link) => (
                   <Link key={link.href} href={link.href}>
-                    <a
+                    <div
                       className={cn(
-                        "font-bold py-3 border-b border-slate-100 last:border-0",
+                        "font-bold py-3 border-b border-slate-100 last:border-0 cursor-pointer",
                         location === link.href
                           ? "text-secondary"
                           : "text-primary",
@@ -121,7 +121,7 @@ export default function Header({ isTransparent = false }: HeaderProps) {
                       onClick={() => setMobileMenuOpen(false)}
                     >
                       {link.label}
-                    </a>
+                    </div>
                   </Link>
                 ))}
 
