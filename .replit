@@ -37,6 +37,7 @@ waitForPort = 5000
 
 [agent]
 mockupState = "MOCKUP"
+expertMode = true
 
 [[ports]]
 localPort = 5000
